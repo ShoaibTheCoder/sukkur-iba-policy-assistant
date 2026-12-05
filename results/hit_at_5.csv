@@ -1,0 +1,5 @@
+method,q_en,q_roman,q_ur
+dense,0.917,0.717,0.817
+hybrid,0.9,0.717,0.733
+rerank,0.95,0.75,0.867
+rerank+rewrite,,0.883,0.867

@@ -1,0 +1,5 @@
+system,variant,correct,made_up,over_refusal,oos_refused
+full,q_roman,0.3,0.033,0.667,
+full,q_ur,0.7,0.167,0.133,
+full_rewrite,q_roman,0.767,0.1,0.133,
+full_rewrite,q_ur,0.667,0.267,0.067,
